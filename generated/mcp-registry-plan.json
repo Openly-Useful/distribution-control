@@ -22,10 +22,10 @@
     {
       "component": "operations-pulse",
       "identityInvariant": "server.json.name === package.json.mcpName === component.mcp.registryName",
-      "mcpRegistryState": "planned",
+      "mcpRegistryState": "published",
       "packageName": "@openly-useful/operations-pulse-mcp",
       "packagePath": "packages/mcp",
-      "packageRegistryState": "planned",
+      "packageRegistryState": "published",
       "registryName": "org.openlyuseful/operations-pulse",
       "serverRecordPath": "mcp-registry/operations-pulse/server.json",
       "transport": "stdio",

@@ -53,9 +53,9 @@
       "hostInstall": "plan-only",
       "id": "operations-pulse",
       "local": "ready",
-      "mcpRegistry": "planned",
+      "mcpRegistry": "published",
       "openai": "published",
-      "packageRegistry": "planned",
+      "packageRegistry": "published",
       "source": "public",
       "version": "0.1.0"
     },

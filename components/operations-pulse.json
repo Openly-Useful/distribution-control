@@ -50,8 +50,8 @@
   "states": {
     "local": "ready",
     "source": "public",
-    "packageRegistry": "planned",
-    "mcpRegistry": "planned",
+    "packageRegistry": "published",
+    "mcpRegistry": "published",
     "openaiMarketplace": "published",
     "claudeMarketplace": "published",
     "hostInstall": "plan-only"
