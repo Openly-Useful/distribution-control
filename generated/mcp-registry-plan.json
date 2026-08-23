@@ -15,7 +15,7 @@
       "packagePath": "mcp/linear-project-mcp-server",
       "packageRegistryState": "planned",
       "registryName": "org.openlyuseful/linear-project",
-      "serverRecordPath": "mcp-registry/linear-project/server.json",
+      "serverRecordPath": "mcp/linear-project-mcp-server/server.json",
       "transport": "stdio",
       "version": "0.1.0"
     },

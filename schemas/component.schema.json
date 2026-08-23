@@ -129,7 +129,7 @@
         "registryName": { "type": "string", "pattern": "^[a-zA-Z0-9.-]+/[a-zA-Z0-9._-]+$" },
         "packageName": { "type": "string", "pattern": "^@openly-useful/[a-z0-9-]+$" },
         "packagePath": { "type": "string", "minLength": 1 },
-        "serverRecordPath": { "type": "string", "pattern": "^mcp-registry/.+/server\\.json$" },
+        "serverRecordPath": { "type": "string", "pattern": "(^|/)server\\.json$" },
         "bin": { "type": "string", "pattern": "^[a-z0-9-]+$" },
         "transport": { "const": "stdio" },
         "version": { "type": "string", "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$" }

@@ -156,7 +156,7 @@ function validateComponent(component, publisher, errors) {
     if (!semver.test(component.mcp.version ?? "")) errors.push(`${id} MCP version must be strict semver`);
     relativePath(component.mcp.packagePath, `${id}.mcp.packagePath`, errors);
     relativePath(component.mcp.serverRecordPath, `${id}.mcp.serverRecordPath`, errors);
-    if (!component.mcp.serverRecordPath.match(/^mcp-registry\/.+\/server\.json$/)) errors.push(`${id} MCP server record path is invalid`);
+    if (!component.mcp.serverRecordPath.match(/(^|\/)server\.json$/)) errors.push(`${id} MCP server record path is invalid`);
     if (component.mcp.transport !== "stdio") errors.push(`${id} MCP transport must be stdio`);
   }
   const states = component.states ?? {};

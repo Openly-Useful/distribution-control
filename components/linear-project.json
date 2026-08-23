@@ -52,7 +52,7 @@
     "registryName": "org.openlyuseful/linear-project",
     "packageName": "@openly-useful/linear-project-mcp-server",
     "packagePath": "mcp/linear-project-mcp-server",
-    "serverRecordPath": "mcp-registry/linear-project/server.json",
+    "serverRecordPath": "mcp/linear-project-mcp-server/server.json",
     "bin": "linear-project-mcp-server",
     "transport": "stdio",
     "version": "0.1.0"
