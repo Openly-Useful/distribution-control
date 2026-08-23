@@ -22,7 +22,7 @@
     {
       "displayName": "Conductor Swarm",
       "id": "conductor-swarm",
-      "marketplaceState": "planned",
+      "marketplaceState": "published",
       "repository": {
         "relativePath": null,
         "state": "public",
@@ -50,7 +50,7 @@
     {
       "displayName": "Linear Project Skills",
       "id": "linear-project",
-      "marketplaceState": "planned",
+      "marketplaceState": "published",
       "repository": {
         "relativePath": null,
         "state": "public",
@@ -78,7 +78,7 @@
     {
       "displayName": "Operations Pulse",
       "id": "operations-pulse",
-      "marketplaceState": "planned",
+      "marketplaceState": "published",
       "repository": {
         "relativePath": null,
         "state": "public",
@@ -96,7 +96,7 @@
     {
       "displayName": "Project Status",
       "id": "project-status",
-      "marketplaceState": "planned",
+      "marketplaceState": "published",
       "repository": {
         "relativePath": null,
         "state": "public",
@@ -114,7 +114,7 @@
     {
       "displayName": "RunGlance",
       "id": "runglance",
-      "marketplaceState": "planned",
+      "marketplaceState": "published",
       "repository": {
         "relativePath": null,
         "state": "public",
@@ -132,7 +132,7 @@
     {
       "displayName": "Skill Feedback Engine",
       "id": "skill-feedback-engine",
-      "marketplaceState": "planned",
+      "marketplaceState": "published",
       "repository": {
         "relativePath": null,
         "state": "public",

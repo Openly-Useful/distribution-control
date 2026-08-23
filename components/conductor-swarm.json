@@ -54,8 +54,8 @@
     "source": "public",
     "packageRegistry": "not-applicable",
     "mcpRegistry": "not-applicable",
-    "openaiMarketplace": "planned",
-    "claudeMarketplace": "planned",
+    "openaiMarketplace": "published",
+    "claudeMarketplace": "published",
     "hostInstall": "plan-only"
   }
 }

@@ -9,9 +9,9 @@ External publication is founder-authorized while LLC formation remains pending. 
 | Component | Version | Source | Local | OpenAI | Claude | Package registry | MCP registry | Host install | Blockers |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Auto Status Checker | — | local-only | hold | hold | hold | hold | not-applicable | hold | public-repository, legacy-hold |
-| Conductor Swarm | 1.2.0 | public | ready | planned | planned | not-applicable | not-applicable | plan-only | none |
-| Linear Project Skills | 0.2.0 | public | ready | planned | planned | planned | planned | plan-only | none |
-| Operations Pulse | 0.1.0 | public | ready | planned | planned | planned | planned | plan-only | none |
-| Project Status | 1.2.0 | public | ready | planned | planned | planned | planned | plan-only | none |
-| RunGlance | 1.2.0 | public | ready | planned | planned | planned | planned | plan-only | none |
-| Skill Feedback Engine | 0.1.0 | public | ready | planned | planned | not-applicable | not-applicable | plan-only | none |
+| Conductor Swarm | 1.2.0 | public | ready | published | published | not-applicable | not-applicable | plan-only | none |
+| Linear Project Skills | 0.2.0 | public | ready | published | published | planned | planned | plan-only | none |
+| Operations Pulse | 0.1.0 | public | ready | published | published | planned | planned | plan-only | none |
+| Project Status | 1.2.0 | public | ready | published | published | planned | planned | plan-only | none |
+| RunGlance | 1.2.0 | public | ready | published | published | planned | planned | plan-only | none |
+| Skill Feedback Engine | 0.1.0 | public | ready | published | published | not-applicable | not-applicable | plan-only | none |
