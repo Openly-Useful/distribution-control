@@ -1,0 +1,120 @@
+{
+  "components": [
+    {
+      "blockers": [
+        "public-repository",
+        "legacy-hold"
+      ],
+      "claude": "hold",
+      "displayName": "Auto Status Checker",
+      "externalReady": false,
+      "hostInstall": "hold",
+      "id": "auto-status-checker",
+      "local": "hold",
+      "mcpRegistry": "not-applicable",
+      "openai": "hold",
+      "packageRegistry": "hold",
+      "source": "local-only",
+      "version": null
+    },
+    {
+      "blockers": [],
+      "claude": "planned",
+      "displayName": "Conductor Swarm",
+      "externalReady": true,
+      "hostInstall": "plan-only",
+      "id": "conductor-swarm",
+      "local": "ready",
+      "mcpRegistry": "not-applicable",
+      "openai": "planned",
+      "packageRegistry": "not-applicable",
+      "source": "public",
+      "version": "1.1.2"
+    },
+    {
+      "blockers": [],
+      "claude": "planned",
+      "displayName": "Linear Project Skills",
+      "externalReady": true,
+      "hostInstall": "plan-only",
+      "id": "linear-project",
+      "local": "ready",
+      "mcpRegistry": "planned",
+      "openai": "planned",
+      "packageRegistry": "planned",
+      "source": "public",
+      "version": "0.2.0"
+    },
+    {
+      "blockers": [],
+      "claude": "planned",
+      "displayName": "Operations Pulse",
+      "externalReady": true,
+      "hostInstall": "plan-only",
+      "id": "operations-pulse",
+      "local": "ready",
+      "mcpRegistry": "planned",
+      "openai": "planned",
+      "packageRegistry": "planned",
+      "source": "public",
+      "version": "0.1.0"
+    },
+    {
+      "blockers": [
+        "public-repository"
+      ],
+      "claude": "planned",
+      "displayName": "Project Status",
+      "externalReady": false,
+      "hostInstall": "plan-only",
+      "id": "project-status",
+      "local": "ready",
+      "mcpRegistry": "planned",
+      "openai": "planned",
+      "packageRegistry": "planned",
+      "source": "private",
+      "version": "1.2.0"
+    },
+    {
+      "blockers": [
+        "public-repository"
+      ],
+      "claude": "planned",
+      "displayName": "RunGlance",
+      "externalReady": false,
+      "hostInstall": "plan-only",
+      "id": "runglance",
+      "local": "ready",
+      "mcpRegistry": "planned",
+      "openai": "planned",
+      "packageRegistry": "planned",
+      "source": "private",
+      "version": "1.2.0"
+    },
+    {
+      "blockers": [],
+      "claude": "planned",
+      "displayName": "Skill Feedback Engine",
+      "externalReady": true,
+      "hostInstall": "plan-only",
+      "id": "skill-feedback-engine",
+      "local": "ready",
+      "mcpRegistry": "not-applicable",
+      "openai": "planned",
+      "packageRegistry": "not-applicable",
+      "source": "public",
+      "version": "0.1.0"
+    }
+  ],
+  "generatedFrom": [
+    "publisher/publisher.json",
+    "components/*.json"
+  ],
+  "publisher": {
+    "displayName": "Openly Useful",
+    "externalPublicationAllowed": true,
+    "legalStatus": "formation-pending",
+    "plannedLegalName": "Openly Useful LLC"
+  },
+  "schemaVersion": 1
+}

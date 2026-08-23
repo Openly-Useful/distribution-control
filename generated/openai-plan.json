@@ -1,0 +1,157 @@
+{
+  "actions": [],
+  "components": [
+    {
+      "displayName": "Auto Status Checker",
+      "id": "auto-status-checker",
+      "marketplaceState": "hold",
+      "repository": {
+        "relativePath": null,
+        "state": "planned",
+        "url": null
+      },
+      "skills": [
+        {
+          "name": "auto-status-checker",
+          "readiness": "hold",
+          "sourcePath": "skills/auto-status-checker"
+        }
+      ],
+      "version": null
+    },
+    {
+      "displayName": "Conductor Swarm",
+      "id": "conductor-swarm",
+      "marketplaceState": "planned",
+      "repository": {
+        "relativePath": null,
+        "state": "public",
+        "url": "https://github.com/Openly-Useful/agent-workflow-swarms"
+      },
+      "skills": [
+        {
+          "name": "conductor-swarm",
+          "readiness": "ready",
+          "sourcePath": "skills/conductor-swarm"
+        },
+        {
+          "name": "pickup-swarm",
+          "readiness": "ready",
+          "sourcePath": "skills/pickup-swarm"
+        },
+        {
+          "name": "cross-tool-continuity-swarm",
+          "readiness": "ready",
+          "sourcePath": "skills/cross-tool-continuity-swarm"
+        }
+      ],
+      "version": "1.1.2"
+    },
+    {
+      "displayName": "Linear Project Skills",
+      "id": "linear-project",
+      "marketplaceState": "planned",
+      "repository": {
+        "relativePath": null,
+        "state": "public",
+        "url": "https://github.com/Openly-Useful/linear-project-skills"
+      },
+      "skills": [
+        {
+          "name": "linear-bootstrap-scoped-project",
+          "readiness": "ready",
+          "sourcePath": "skills/linear-bootstrap-scoped-project"
+        },
+        {
+          "name": "linear-sync-project-work",
+          "readiness": "ready",
+          "sourcePath": "skills/linear-sync-project-work"
+        },
+        {
+          "name": "linear-reconcile-project-history",
+          "readiness": "ready",
+          "sourcePath": "skills/linear-reconcile-project-history"
+        }
+      ],
+      "version": "0.2.0"
+    },
+    {
+      "displayName": "Operations Pulse",
+      "id": "operations-pulse",
+      "marketplaceState": "planned",
+      "repository": {
+        "relativePath": null,
+        "state": "public",
+        "url": "https://github.com/Openly-Useful/operations-pulse"
+      },
+      "skills": [
+        {
+          "name": "operations-pulse",
+          "readiness": "ready",
+          "sourcePath": "skill/operations-pulse"
+        }
+      ],
+      "version": "0.1.0"
+    },
+    {
+      "displayName": "Project Status",
+      "id": "project-status",
+      "marketplaceState": "planned",
+      "repository": {
+        "relativePath": null,
+        "state": "planned",
+        "url": "https://github.com/Openly-Useful/project-status"
+      },
+      "skills": [
+        {
+          "name": "project-status",
+          "readiness": "ready",
+          "sourcePath": "skill/project-status"
+        }
+      ],
+      "version": "1.2.0"
+    },
+    {
+      "displayName": "RunGlance",
+      "id": "runglance",
+      "marketplaceState": "planned",
+      "repository": {
+        "relativePath": null,
+        "state": "planned",
+        "url": "https://github.com/Openly-Useful/runglance"
+      },
+      "skills": [
+        {
+          "name": "runglance",
+          "readiness": "ready",
+          "sourcePath": "skill/runglance"
+        }
+      ],
+      "version": "1.2.0"
+    },
+    {
+      "displayName": "Skill Feedback Engine",
+      "id": "skill-feedback-engine",
+      "marketplaceState": "planned",
+      "repository": {
+        "relativePath": null,
+        "state": "public",
+        "url": "https://github.com/Openly-Useful/skill-feedback-engine"
+      },
+      "skills": [
+        {
+          "name": "skill-feedback-engine",
+          "readiness": "ready",
+          "sourcePath": "skills/skill-feedback-engine"
+        }
+      ],
+      "version": "0.1.0"
+    }
+  ],
+  "externalPublicationAllowed": true,
+  "legalStatus": "formation-pending",
+  "mode": "plan-only",
+  "provider": "openai",
+  "publisher": "Openly Useful",
+  "schemaVersion": 1
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "../schemas/component.schema.json",
+  "schemaVersion": 1,
+  "id": "auto-status-checker",
+  "displayName": "Auto Status Checker",
+  "publisherId": "openly-useful",
+  "version": null,
+  "classification": "legacy",
+  "lifecycle": "hold-legacy",
+  "license": "MIT",
+  "ownership": {
+    "model": "not-recorded",
+    "assignmentRequired": null,
+    "plannedCompanyRole": "not-decided"
+  },
+  "repository": {
+    "current": {
+      "state": "local-only",
+      "url": null,
+      "relativePath": null
+    },
+    "publicTarget": {
+      "state": "planned",
+      "url": null,
+      "relativePath": null
+    }
+  },
+  "policyUrls": {
+    "privacy": "https://openlyuseful.org/legal/privacy",
+    "terms": "https://openlyuseful.org/legal/terms",
+    "security": "https://openlyuseful.org/security",
+    "support": "https://openlyuseful.org/support"
+  },
+  "skills": [
+    {
+      "name": "auto-status-checker",
+      "sourcePath": "skills/auto-status-checker",
+      "providers": { "portable": "hold", "openai": "hold", "claude": "hold" }
+    }
+  ],
+  "mcp": null,
+  "states": {
+    "local": "hold",
+    "source": "local-only",
+    "packageRegistry": "hold",
+    "mcpRegistry": "not-applicable",
+    "openaiMarketplace": "hold",
+    "claudeMarketplace": "hold",
+    "hostInstall": "hold"
+  }
+}

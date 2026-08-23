@@ -1,0 +1,70 @@
+{
+  "artifactPolicy": {
+    "activation": "Openly Useful is founder-operated while Openly Useful LLC formation is pending. External source and registry publication is authorized by the founder-owner. The planned LLC must not be represented as formed, active, or the operator until formation is accepted; later LLC operation does not require a transfer of RunGlance ownership.",
+    "authorityEndpoint": "This manifest is the published authority endpoint for Openly Useful publisher and marketplace verification. It is projected from the governed editable publisher source.",
+    "derivation": "Provider-specific skills, MCP manifests, packages, and marketplace listings must derive publisher identity, domains, policy URLs, contacts, and namespaces from this published authority endpoint."
+  },
+  "authorityManifest": "https://openlyuseful.org/publisher/manifest.json",
+  "authorityManifestMirror": "https://github.com/Openly-Useful/openlyuseful.org/blob/main/publisher/manifest.json",
+  "contacts": {
+    "public": "hello@openlyuseful.org",
+    "routing": "Use the email subject to route publishing, security, legal, and support requests."
+  },
+  "displayName": "Openly Useful",
+  "domains": {
+    "openSource": "https://openlyuseful.org",
+    "publicAuthority": "openlyuseful.org",
+    "studio": "https://openlyuseful.com"
+  },
+  "id": "openly-useful",
+  "lastUpdated": "2026-08-23",
+  "legal": {
+    "activeName": null,
+    "currentOperator": {
+      "displayName": "Founder of Openly Useful",
+      "operatingAs": "Openly Useful",
+      "type": "founder-individual"
+    },
+    "plannedName": "Openly Useful LLC",
+    "plannedRoles": [
+      "publisher",
+      "operator",
+      "licensee"
+    ],
+    "status": "formation-pending"
+  },
+  "namespaces": {
+    "npm": "@openly-useful",
+    "openSourceMcp": "org.openlyuseful",
+    "reservedStudioMcp": "com.openlyuseful"
+  },
+  "organization": {
+    "github": "https://github.com/Openly-Useful"
+  },
+  "policies": {
+    "privacy": "https://openlyuseful.org/legal/privacy",
+    "security": "https://openlyuseful.org/security",
+    "support": "https://openlyuseful.org/support",
+    "terms": "https://openlyuseful.org/legal/terms"
+  },
+  "policyMirrors": {
+    "privacy": "https://github.com/Openly-Useful/openlyuseful.org/blob/main/legal/privacy.html",
+    "security": "https://github.com/Openly-Useful/openlyuseful.org/blob/main/security.html",
+    "support": "https://github.com/Openly-Useful/openlyuseful.org/blob/main/support.html",
+    "terms": "https://github.com/Openly-Useful/openlyuseful.org/blob/main/legal/terms.html"
+  },
+  "publication": {
+    "authorization": "granted",
+    "authorizationBasis": "founder-owner-direct",
+    "blockingRequirements": [
+      "namespace-verification",
+      "provider-account-authentication",
+      "provider-review"
+    ],
+    "effectiveWhileFormationPending": true,
+    "externalPublicationAllowed": true,
+    "localGenerationAllowed": true,
+    "localTestingAllowed": true
+  },
+  "schemaVersion": 1
+}

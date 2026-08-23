@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openlyuseful.org/schemas/distribution/publisher.schema.json",
+  "title": "Openly Useful publisher record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema",
+    "schemaVersion",
+    "id",
+    "displayName",
+    "authorityManifest",
+    "legal",
+    "domains",
+    "organization",
+    "namespaces",
+    "contacts",
+    "policies",
+    "policyMirrors",
+    "authorityManifestMirror",
+    "publication",
+    "artifactPolicy",
+    "lastUpdated"
+  ],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "const": 1 },
+    "id": { "const": "openly-useful" },
+    "displayName": { "const": "Openly Useful" },
+    "authorityManifest": { "const": "https://openlyuseful.org/publisher/manifest.json" },
+    "legal": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["plannedName", "activeName", "status", "currentOperator", "plannedRoles"],
+      "properties": {
+        "plannedName": { "const": "Openly Useful LLC" },
+        "activeName": { "type": ["string", "null"] },
+        "status": { "enum": ["formation-pending", "active"] },
+        "currentOperator": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "displayName", "operatingAs"],
+          "properties": {
+            "type": { "enum": ["founder-individual", "legal-entity"] },
+            "displayName": { "type": "string", "minLength": 1 },
+            "operatingAs": { "const": "Openly Useful" }
+          }
+        },
+        "plannedRoles": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "enum": ["publisher", "operator", "licensee"] }
+        }
+      }
+    },
+    "domains": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["studio", "openSource", "publicAuthority"],
+      "properties": {
+        "studio": { "const": "https://openlyuseful.com" },
+        "openSource": { "const": "https://openlyuseful.org" },
+        "publicAuthority": { "const": "openlyuseful.org" }
+      }
+    },
+    "organization": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["github"],
+      "properties": {
+        "github": { "type": "string", "format": "uri" }
+      }
+    },
+    "namespaces": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["npm", "openSourceMcp", "reservedStudioMcp"],
+      "properties": {
+        "npm": { "const": "@openly-useful" },
+        "openSourceMcp": { "const": "org.openlyuseful" },
+        "reservedStudioMcp": { "const": "com.openlyuseful" }
+      }
+    },
+    "contacts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["public", "routing"],
+      "properties": {
+        "public": { "const": "hello@openlyuseful.org" },
+        "routing": { "type": "string", "minLength": 1 }
+      }
+    },
+    "policies": { "$ref": "component.schema.json#/$defs/policyUrls" },
+    "policyMirrors": { "$ref": "component.schema.json#/$defs/policyUrls" },
+    "authorityManifestMirror": { "type": "string", "format": "uri", "pattern": "^https://" },
+    "publication": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "localGenerationAllowed",
+        "localTestingAllowed",
+        "externalPublicationAllowed",
+        "authorization",
+        "authorizationBasis",
+        "effectiveWhileFormationPending",
+        "blockingRequirements"
+      ],
+      "properties": {
+        "localGenerationAllowed": { "type": "boolean" },
+        "localTestingAllowed": { "type": "boolean" },
+        "externalPublicationAllowed": { "type": "boolean" },
+        "authorization": { "enum": ["withheld", "granted"] },
+        "authorizationBasis": { "enum": ["founder-owner-direct", "legal-entity-authorization"] },
+        "effectiveWhileFormationPending": { "type": "boolean" },
+        "blockingRequirements": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "artifactPolicy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["authorityEndpoint", "derivation", "activation"],
+      "properties": {
+        "authorityEndpoint": { "type": "string", "minLength": 1 },
+        "derivation": { "type": "string", "minLength": 1 },
+        "activation": { "type": "string", "minLength": 1 }
+      }
+    },
+    "lastUpdated": { "type": "string", "format": "date" }
+  }
+}

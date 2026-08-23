@@ -1,0 +1,185 @@
+{
+  "actions": [],
+  "components": [
+    {
+      "component": "auto-status-checker",
+      "proposedTargets": [],
+      "skill": "auto-status-checker",
+      "sourcePath": "skills/auto-status-checker",
+      "sourceRepository": {
+        "relativePath": null,
+        "state": "local-only",
+        "url": null
+      },
+      "state": "hold"
+    },
+    {
+      "component": "conductor-swarm",
+      "proposedTargets": [
+        "~/.agents/skills/conductor-swarm",
+        "~/.codex/skills/conductor-swarm",
+        "~/.claude/skills/conductor-swarm"
+      ],
+      "skill": "conductor-swarm",
+      "sourcePath": "skills/conductor-swarm",
+      "sourceRepository": {
+        "relativePath": null,
+        "state": "public",
+        "url": "https://github.com/Openly-Useful/agent-workflow-swarms"
+      },
+      "state": "plan-only"
+    },
+    {
+      "component": "conductor-swarm",
+      "proposedTargets": [
+        "~/.agents/skills/pickup-swarm",
+        "~/.codex/skills/pickup-swarm",
+        "~/.claude/skills/pickup-swarm"
+      ],
+      "skill": "pickup-swarm",
+      "sourcePath": "skills/pickup-swarm",
+      "sourceRepository": {
+        "relativePath": null,
+        "state": "public",
+        "url": "https://github.com/Openly-Useful/agent-workflow-swarms"
+      },
+      "state": "plan-only"
+    },
+    {
+      "component": "conductor-swarm",
+      "proposedTargets": [
+        "~/.agents/skills/cross-tool-continuity-swarm",
+        "~/.codex/skills/cross-tool-continuity-swarm",
+        "~/.claude/skills/cross-tool-continuity-swarm"
+      ],
+      "skill": "cross-tool-continuity-swarm",
+      "sourcePath": "skills/cross-tool-continuity-swarm",
+      "sourceRepository": {
+        "relativePath": null,
+        "state": "public",
+        "url": "https://github.com/Openly-Useful/agent-workflow-swarms"
+      },
+      "state": "plan-only"
+    },
+    {
+      "component": "linear-project",
+      "proposedTargets": [
+        "~/.agents/skills/linear-bootstrap-scoped-project",
+        "~/.codex/skills/linear-bootstrap-scoped-project",
+        "~/.claude/skills/linear-bootstrap-scoped-project"
+      ],
+      "skill": "linear-bootstrap-scoped-project",
+      "sourcePath": "skills/linear-bootstrap-scoped-project",
+      "sourceRepository": {
+        "relativePath": null,
+        "state": "public",
+        "url": "https://github.com/Openly-Useful/linear-project-skills"
+      },
+      "state": "plan-only"
+    },
+    {
+      "component": "linear-project",
+      "proposedTargets": [
+        "~/.agents/skills/linear-sync-project-work",
+        "~/.codex/skills/linear-sync-project-work",
+        "~/.claude/skills/linear-sync-project-work"
+      ],
+      "skill": "linear-sync-project-work",
+      "sourcePath": "skills/linear-sync-project-work",
+      "sourceRepository": {
+        "relativePath": null,
+        "state": "public",
+        "url": "https://github.com/Openly-Useful/linear-project-skills"
+      },
+      "state": "plan-only"
+    },
+    {
+      "component": "linear-project",
+      "proposedTargets": [
+        "~/.agents/skills/linear-reconcile-project-history",
+        "~/.codex/skills/linear-reconcile-project-history",
+        "~/.claude/skills/linear-reconcile-project-history"
+      ],
+      "skill": "linear-reconcile-project-history",
+      "sourcePath": "skills/linear-reconcile-project-history",
+      "sourceRepository": {
+        "relativePath": null,
+        "state": "public",
+        "url": "https://github.com/Openly-Useful/linear-project-skills"
+      },
+      "state": "plan-only"
+    },
+    {
+      "component": "operations-pulse",
+      "proposedTargets": [
+        "~/.agents/skills/operations-pulse",
+        "~/.codex/skills/operations-pulse",
+        "~/.claude/skills/operations-pulse"
+      ],
+      "skill": "operations-pulse",
+      "sourcePath": "skill/operations-pulse",
+      "sourceRepository": {
+        "relativePath": null,
+        "state": "public",
+        "url": "https://github.com/Openly-Useful/operations-pulse"
+      },
+      "state": "plan-only"
+    },
+    {
+      "component": "project-status",
+      "proposedTargets": [
+        "~/.agents/skills/project-status",
+        "~/.codex/skills/project-status",
+        "~/.claude/skills/project-status"
+      ],
+      "skill": "project-status",
+      "sourcePath": "skill/project-status",
+      "sourceRepository": {
+        "relativePath": null,
+        "state": "private",
+        "url": "https://github.com/MeekPhills/project-status-initiative"
+      },
+      "state": "plan-only"
+    },
+    {
+      "component": "runglance",
+      "proposedTargets": [
+        "~/.agents/skills/runglance",
+        "~/.codex/skills/runglance",
+        "~/.claude/skills/runglance"
+      ],
+      "skill": "runglance",
+      "sourcePath": "skill/runglance",
+      "sourceRepository": {
+        "relativePath": null,
+        "state": "private",
+        "url": "https://github.com/MeekPhills/project-status-initiative"
+      },
+      "state": "plan-only"
+    },
+    {
+      "component": "skill-feedback-engine",
+      "proposedTargets": [
+        "~/.agents/skills/skill-feedback-engine",
+        "~/.codex/skills/skill-feedback-engine",
+        "~/.claude/skills/skill-feedback-engine"
+      ],
+      "skill": "skill-feedback-engine",
+      "sourcePath": "skills/skill-feedback-engine",
+      "sourceRepository": {
+        "relativePath": null,
+        "state": "public",
+        "url": "https://github.com/Openly-Useful/skill-feedback-engine"
+      },
+      "state": "plan-only"
+    }
+  ],
+  "discoveryRoots": [
+    "~/.agents/skills",
+    "~/.codex/skills",
+    "~/.claude/skills"
+  ],
+  "mode": "plan-only",
+  "mutatesHostConfiguration": false,
+  "schemaVersion": 1
+}

@@ -1,0 +1,59 @@
+{
+  "actions": [],
+  "externalPublicationAllowed": true,
+  "mode": "plan-only",
+  "namespace": "org.openlyuseful",
+  "preview": true,
+  "provider": "official-mcp-registry",
+  "schemaVersion": 1,
+  "servers": [
+    {
+      "component": "linear-project",
+      "identityInvariant": "server.json.name === package.json.mcpName === component.mcp.registryName",
+      "mcpRegistryState": "planned",
+      "packageName": "@openly-useful/linear-project-mcp-server",
+      "packagePath": "mcp/linear-project-mcp-server",
+      "packageRegistryState": "planned",
+      "registryName": "org.openlyuseful/linear-project",
+      "serverRecordPath": "mcp-registry/linear-project/server.json",
+      "transport": "stdio",
+      "version": "0.1.0"
+    },
+    {
+      "component": "operations-pulse",
+      "identityInvariant": "server.json.name === package.json.mcpName === component.mcp.registryName",
+      "mcpRegistryState": "planned",
+      "packageName": "@openly-useful/operations-pulse-mcp",
+      "packagePath": "packages/mcp",
+      "packageRegistryState": "planned",
+      "registryName": "org.openlyuseful/operations-pulse",
+      "serverRecordPath": "mcp-registry/operations-pulse/server.json",
+      "transport": "stdio",
+      "version": "0.1.0"
+    },
+    {
+      "component": "project-status",
+      "identityInvariant": "server.json.name === package.json.mcpName === component.mcp.registryName",
+      "mcpRegistryState": "planned",
+      "packageName": "@openly-useful/project-status-mcp",
+      "packagePath": "packages/mcp",
+      "packageRegistryState": "planned",
+      "registryName": "org.openlyuseful/project-status",
+      "serverRecordPath": "mcp-registry/project-status/server.json",
+      "transport": "stdio",
+      "version": "1.2.0"
+    },
+    {
+      "component": "runglance",
+      "identityInvariant": "server.json.name === package.json.mcpName === component.mcp.registryName",
+      "mcpRegistryState": "planned",
+      "packageName": "@openly-useful/runglance-mcp",
+      "packagePath": "packages/runglance-mcp",
+      "packageRegistryState": "planned",
+      "registryName": "org.openlyuseful/runglance",
+      "serverRecordPath": "mcp-registry/runglance/server.json",
+      "transport": "stdio",
+      "version": "1.2.0"
+    }
+  ]
+}

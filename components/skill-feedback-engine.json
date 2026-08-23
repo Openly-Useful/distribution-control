@@ -1,0 +1,51 @@
+{
+  "$schema": "../schemas/component.schema.json",
+  "schemaVersion": 1,
+  "id": "skill-feedback-engine",
+  "displayName": "Skill Feedback Engine",
+  "publisherId": "openly-useful",
+  "version": "0.1.0",
+  "classification": "open-source",
+  "lifecycle": "active",
+  "license": "MIT",
+  "ownership": {
+    "model": "not-recorded",
+    "assignmentRequired": null,
+    "plannedCompanyRole": "publisher-operator-licensee"
+  },
+  "repository": {
+    "current": {
+      "state": "public",
+      "url": "https://github.com/Openly-Useful/skill-feedback-engine",
+      "relativePath": null
+    },
+    "publicTarget": {
+      "state": "public",
+      "url": "https://github.com/Openly-Useful/skill-feedback-engine",
+      "relativePath": null
+    }
+  },
+  "policyUrls": {
+    "privacy": "https://openlyuseful.org/legal/privacy",
+    "terms": "https://openlyuseful.org/legal/terms",
+    "security": "https://openlyuseful.org/security",
+    "support": "https://openlyuseful.org/support"
+  },
+  "skills": [
+    {
+      "name": "skill-feedback-engine",
+      "sourcePath": "skills/skill-feedback-engine",
+      "providers": { "portable": "ready", "openai": "ready", "claude": "ready" }
+    }
+  ],
+  "mcp": null,
+  "states": {
+    "local": "ready",
+    "source": "public",
+    "packageRegistry": "not-applicable",
+    "mcpRegistry": "not-applicable",
+    "openaiMarketplace": "planned",
+    "claudeMarketplace": "planned",
+    "hostInstall": "plan-only"
+  }
+}

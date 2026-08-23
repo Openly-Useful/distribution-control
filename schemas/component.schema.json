@@ -1,0 +1,156 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openlyuseful.org/schemas/distribution/component.schema.json",
+  "title": "Openly Useful distributable component",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema",
+    "schemaVersion",
+    "id",
+    "displayName",
+    "publisherId",
+    "version",
+    "classification",
+    "lifecycle",
+    "license",
+    "ownership",
+    "repository",
+    "policyUrls",
+    "skills",
+    "mcp",
+    "states"
+  ],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "const": 1 },
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "displayName": { "type": "string", "minLength": 1 },
+    "publisherId": { "const": "openly-useful" },
+    "version": {
+      "anyOf": [
+        { "type": "string", "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$" },
+        { "type": "null" }
+      ]
+    },
+    "classification": { "enum": ["open-source", "internal", "legacy"] },
+    "lifecycle": { "enum": ["release-candidate", "active", "incubating", "hold-legacy"] },
+    "license": { "type": ["string", "null"] },
+    "ownership": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["model", "assignmentRequired", "plannedCompanyRole"],
+      "properties": {
+        "model": { "enum": ["founder-personal", "organization", "not-recorded"] },
+        "assignmentRequired": { "type": ["boolean", "null"] },
+        "plannedCompanyRole": { "enum": ["publisher-operator-licensee", "publisher-operator", "not-decided"] }
+      }
+    },
+    "repository": { "$ref": "#/$defs/repository" },
+    "policyUrls": { "$ref": "#/$defs/policyUrls" },
+    "skills": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/skill" }
+    },
+    "mcp": {
+      "anyOf": [
+        { "type": "null" },
+        { "$ref": "#/$defs/mcp" }
+      ]
+    },
+    "states": { "$ref": "#/$defs/states" }
+  },
+  "$defs": {
+    "policyUrls": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["privacy", "terms", "security", "support"],
+      "properties": {
+        "privacy": { "type": "string", "format": "uri", "pattern": "^https://" },
+        "terms": { "type": "string", "format": "uri", "pattern": "^https://" },
+        "security": { "type": "string", "format": "uri", "pattern": "^https://" },
+        "support": { "type": "string", "format": "uri", "pattern": "^https://" }
+      }
+    },
+    "repositoryLocation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["state", "url", "relativePath"],
+      "properties": {
+        "state": { "enum": ["public", "private", "local-only", "planned"] },
+        "url": { "type": ["string", "null"] },
+        "relativePath": { "type": ["string", "null"] }
+      }
+    },
+    "repository": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["current", "publicTarget"],
+      "properties": {
+        "current": { "$ref": "#/$defs/repositoryLocation" },
+        "publicTarget": { "$ref": "#/$defs/repositoryLocation" }
+      }
+    },
+    "skill": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "sourcePath", "providers"],
+      "properties": {
+        "name": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+        "sourcePath": { "type": "string", "minLength": 1 },
+        "providers": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["portable", "openai", "claude"],
+          "properties": {
+            "portable": { "$ref": "#/$defs/providerState" },
+            "openai": { "$ref": "#/$defs/providerState" },
+            "claude": { "$ref": "#/$defs/providerState" }
+          }
+        }
+      }
+    },
+    "providerState": {
+      "enum": ["ready", "planned", "hold", "not-applicable"]
+    },
+    "mcp": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "registryName",
+        "packageName",
+        "packagePath",
+        "serverRecordPath",
+        "bin",
+        "transport",
+        "version"
+      ],
+      "properties": {
+        "registryName": { "type": "string", "pattern": "^[a-zA-Z0-9.-]+/[a-zA-Z0-9._-]+$" },
+        "packageName": { "type": "string", "pattern": "^@openly-useful/[a-z0-9-]+$" },
+        "packagePath": { "type": "string", "minLength": 1 },
+        "serverRecordPath": { "type": "string", "pattern": "^mcp-registry/.+/server\\.json$" },
+        "bin": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "transport": { "const": "stdio" },
+        "version": { "type": "string", "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$" }
+      }
+    },
+    "states": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["local", "source", "packageRegistry", "mcpRegistry", "openaiMarketplace", "claudeMarketplace", "hostInstall"],
+      "properties": {
+        "local": { "enum": ["ready", "planned", "hold"] },
+        "source": { "enum": ["public", "private", "local-only"] },
+        "packageRegistry": { "$ref": "#/$defs/externalState" },
+        "mcpRegistry": { "$ref": "#/$defs/externalState" },
+        "openaiMarketplace": { "$ref": "#/$defs/externalState" },
+        "claudeMarketplace": { "$ref": "#/$defs/externalState" },
+        "hostInstall": { "enum": ["plan-only", "hold"] }
+      }
+    },
+    "externalState": {
+      "enum": ["blocked-formation", "planned", "published", "hold", "not-applicable"]
+    }
+  }
+}

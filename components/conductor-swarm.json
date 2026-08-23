@@ -1,0 +1,61 @@
+{
+  "$schema": "../schemas/component.schema.json",
+  "schemaVersion": 1,
+  "id": "conductor-swarm",
+  "displayName": "Conductor Swarm",
+  "publisherId": "openly-useful",
+  "version": "1.1.2",
+  "classification": "open-source",
+  "lifecycle": "active",
+  "license": "MIT",
+  "ownership": {
+    "model": "not-recorded",
+    "assignmentRequired": null,
+    "plannedCompanyRole": "publisher-operator-licensee"
+  },
+  "repository": {
+    "current": {
+      "state": "public",
+      "url": "https://github.com/Openly-Useful/agent-workflow-swarms",
+      "relativePath": null
+    },
+    "publicTarget": {
+      "state": "public",
+      "url": "https://github.com/Openly-Useful/agent-workflow-swarms",
+      "relativePath": null
+    }
+  },
+  "policyUrls": {
+    "privacy": "https://openlyuseful.org/legal/privacy",
+    "terms": "https://openlyuseful.org/legal/terms",
+    "security": "https://openlyuseful.org/security",
+    "support": "https://openlyuseful.org/support"
+  },
+  "skills": [
+    {
+      "name": "conductor-swarm",
+      "sourcePath": "skills/conductor-swarm",
+      "providers": { "portable": "ready", "openai": "ready", "claude": "ready" }
+    },
+    {
+      "name": "pickup-swarm",
+      "sourcePath": "skills/pickup-swarm",
+      "providers": { "portable": "ready", "openai": "ready", "claude": "ready" }
+    },
+    {
+      "name": "cross-tool-continuity-swarm",
+      "sourcePath": "skills/cross-tool-continuity-swarm",
+      "providers": { "portable": "ready", "openai": "ready", "claude": "ready" }
+    }
+  ],
+  "mcp": null,
+  "states": {
+    "local": "ready",
+    "source": "public",
+    "packageRegistry": "not-applicable",
+    "mcpRegistry": "not-applicable",
+    "openaiMarketplace": "planned",
+    "claudeMarketplace": "planned",
+    "hostInstall": "plan-only"
+  }
+}

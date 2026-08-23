@@ -1,0 +1,63 @@
+{
+  "$schema": "../schemas/component.schema.json",
+  "schemaVersion": 1,
+  "id": "project-status",
+  "displayName": "Project Status",
+  "publisherId": "openly-useful",
+  "version": "1.2.0",
+  "classification": "open-source",
+  "lifecycle": "release-candidate",
+  "license": "Apache-2.0",
+  "ownership": {
+    "model": "not-recorded",
+    "assignmentRequired": null,
+    "plannedCompanyRole": "publisher-operator-licensee"
+  },
+  "repository": {
+    "current": {
+      "state": "private",
+      "url": "https://github.com/MeekPhills/project-status-initiative",
+      "relativePath": null
+    },
+    "publicTarget": {
+      "state": "planned",
+      "url": "https://github.com/Openly-Useful/project-status",
+      "relativePath": null
+    }
+  },
+  "policyUrls": {
+    "privacy": "https://openlyuseful.org/legal/privacy",
+    "terms": "https://openlyuseful.org/legal/terms",
+    "security": "https://openlyuseful.org/security",
+    "support": "https://openlyuseful.org/support"
+  },
+  "skills": [
+    {
+      "name": "project-status",
+      "sourcePath": "skill/project-status",
+      "providers": {
+        "portable": "ready",
+        "openai": "ready",
+        "claude": "ready"
+      }
+    }
+  ],
+  "mcp": {
+    "registryName": "org.openlyuseful/project-status",
+    "packageName": "@openly-useful/project-status-mcp",
+    "packagePath": "packages/mcp",
+    "serverRecordPath": "mcp-registry/project-status/server.json",
+    "bin": "project-status-mcp",
+    "transport": "stdio",
+    "version": "1.2.0"
+  },
+  "states": {
+    "local": "ready",
+    "source": "private",
+    "packageRegistry": "planned",
+    "mcpRegistry": "planned",
+    "openaiMarketplace": "planned",
+    "claudeMarketplace": "planned",
+    "hostInstall": "plan-only"
+  }
+}

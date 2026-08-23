@@ -1,0 +1,63 @@
+{
+  "$schema": "../schemas/component.schema.json",
+  "schemaVersion": 1,
+  "id": "runglance",
+  "displayName": "RunGlance",
+  "publisherId": "openly-useful",
+  "version": "1.2.0",
+  "classification": "open-source",
+  "lifecycle": "release-candidate",
+  "license": "Apache-2.0",
+  "ownership": {
+    "model": "founder-personal",
+    "assignmentRequired": false,
+    "plannedCompanyRole": "publisher-operator-licensee"
+  },
+  "repository": {
+    "current": {
+      "state": "private",
+      "url": "https://github.com/MeekPhills/project-status-initiative",
+      "relativePath": null
+    },
+    "publicTarget": {
+      "state": "planned",
+      "url": "https://github.com/Openly-Useful/runglance",
+      "relativePath": null
+    }
+  },
+  "policyUrls": {
+    "privacy": "https://openlyuseful.org/legal/privacy",
+    "terms": "https://openlyuseful.org/legal/terms",
+    "security": "https://openlyuseful.org/security",
+    "support": "https://openlyuseful.org/support"
+  },
+  "skills": [
+    {
+      "name": "runglance",
+      "sourcePath": "skill/runglance",
+      "providers": {
+        "portable": "ready",
+        "openai": "ready",
+        "claude": "ready"
+      }
+    }
+  ],
+  "mcp": {
+    "registryName": "org.openlyuseful/runglance",
+    "packageName": "@openly-useful/runglance-mcp",
+    "packagePath": "packages/runglance-mcp",
+    "serverRecordPath": "mcp-registry/runglance/server.json",
+    "bin": "runglance-mcp",
+    "transport": "stdio",
+    "version": "1.2.0"
+  },
+  "states": {
+    "local": "ready",
+    "source": "private",
+    "packageRegistry": "planned",
+    "mcpRegistry": "planned",
+    "openaiMarketplace": "planned",
+    "claudeMarketplace": "planned",
+    "hostInstall": "plan-only"
+  }
+}
