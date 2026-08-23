@@ -10,10 +10,10 @@
     {
       "component": "linear-project",
       "identityInvariant": "server.json.name === package.json.mcpName === component.mcp.registryName",
-      "mcpRegistryState": "planned",
+      "mcpRegistryState": "published",
       "packageName": "@openly-useful/linear-project-mcp-server",
       "packagePath": "mcp/linear-project-mcp-server",
-      "packageRegistryState": "planned",
+      "packageRegistryState": "published",
       "registryName": "org.openlyuseful/linear-project",
       "serverRecordPath": "mcp/linear-project-mcp-server/server.json",
       "transport": "stdio",
