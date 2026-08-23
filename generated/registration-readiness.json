@@ -43,7 +43,7 @@
       "openai": "published",
       "packageRegistry": "published",
       "source": "public",
-      "version": "0.2.0"
+      "version": "0.2.1"
     },
     {
       "blockers": [],
@@ -57,7 +57,7 @@
       "openai": "published",
       "packageRegistry": "published",
       "source": "public",
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
     {
       "blockers": [],
@@ -67,11 +67,11 @@
       "hostInstall": "plan-only",
       "id": "project-status",
       "local": "ready",
-      "mcpRegistry": "planned",
+      "mcpRegistry": "published",
       "openai": "published",
-      "packageRegistry": "planned",
+      "packageRegistry": "published",
       "source": "public",
-      "version": "1.2.0"
+      "version": "1.2.1"
     },
     {
       "blockers": [],
@@ -81,11 +81,11 @@
       "hostInstall": "plan-only",
       "id": "runglance",
       "local": "ready",
-      "mcpRegistry": "planned",
+      "mcpRegistry": "published",
       "openai": "published",
-      "packageRegistry": "planned",
+      "packageRegistry": "published",
       "source": "public",
-      "version": "1.2.0"
+      "version": "1.2.1"
     },
     {
       "blockers": [],

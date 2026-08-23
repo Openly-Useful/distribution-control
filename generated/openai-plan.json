@@ -73,7 +73,7 @@
           "sourcePath": "skills/linear-reconcile-project-history"
         }
       ],
-      "version": "0.2.0"
+      "version": "0.2.1"
     },
     {
       "displayName": "Operations Pulse",
@@ -91,7 +91,7 @@
           "sourcePath": "skill/operations-pulse"
         }
       ],
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
     {
       "displayName": "Project Status",
@@ -109,7 +109,7 @@
           "sourcePath": "skill/project-status"
         }
       ],
-      "version": "1.2.0"
+      "version": "1.2.1"
     },
     {
       "displayName": "RunGlance",
@@ -127,7 +127,7 @@
           "sourcePath": "skill/runglance"
         }
       ],
-      "version": "1.2.0"
+      "version": "1.2.1"
     },
     {
       "displayName": "Skill Feedback Engine",
