@@ -60,35 +60,31 @@
       "version": "0.1.0"
     },
     {
-      "blockers": [
-        "public-repository"
-      ],
+      "blockers": [],
       "claude": "planned",
       "displayName": "Project Status",
-      "externalReady": false,
+      "externalReady": true,
       "hostInstall": "plan-only",
       "id": "project-status",
       "local": "ready",
       "mcpRegistry": "planned",
       "openai": "planned",
       "packageRegistry": "planned",
-      "source": "private",
+      "source": "public",
       "version": "1.2.0"
     },
     {
-      "blockers": [
-        "public-repository"
-      ],
+      "blockers": [],
       "claude": "planned",
       "displayName": "RunGlance",
-      "externalReady": false,
+      "externalReady": true,
       "hostInstall": "plan-only",
       "id": "runglance",
       "local": "ready",
       "mcpRegistry": "planned",
       "openai": "planned",
       "packageRegistry": "planned",
-      "source": "private",
+      "source": "public",
       "version": "1.2.0"
     },
     {

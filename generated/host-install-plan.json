@@ -136,8 +136,8 @@
       "sourcePath": "skill/project-status",
       "sourceRepository": {
         "relativePath": null,
-        "state": "private",
-        "url": "https://github.com/MeekPhills/project-status-initiative"
+        "state": "public",
+        "url": "https://github.com/Openly-Useful/project-status"
       },
       "state": "plan-only"
     },
@@ -152,8 +152,8 @@
       "sourcePath": "skill/runglance",
       "sourceRepository": {
         "relativePath": null,
-        "state": "private",
-        "url": "https://github.com/MeekPhills/project-status-initiative"
+        "state": "public",
+        "url": "https://github.com/Openly-Useful/project-status"
       },
       "state": "plan-only"
     },

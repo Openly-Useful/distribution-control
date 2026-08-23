@@ -12,6 +12,6 @@ External publication is founder-authorized while LLC formation remains pending. 
 | Conductor Swarm | 1.2.0 | public | ready | planned | planned | not-applicable | not-applicable | plan-only | none |
 | Linear Project Skills | 0.2.0 | public | ready | planned | planned | planned | planned | plan-only | none |
 | Operations Pulse | 0.1.0 | public | ready | planned | planned | planned | planned | plan-only | none |
-| Project Status | 1.2.0 | private | ready | planned | planned | planned | planned | plan-only | public-repository |
-| RunGlance | 1.2.0 | private | ready | planned | planned | planned | planned | plan-only | public-repository |
+| Project Status | 1.2.0 | public | ready | planned | planned | planned | planned | plan-only | none |
+| RunGlance | 1.2.0 | public | ready | planned | planned | planned | planned | plan-only | none |
 | Skill Feedback Engine | 0.1.0 | public | ready | planned | planned | not-applicable | not-applicable | plan-only | none |

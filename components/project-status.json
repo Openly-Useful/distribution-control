@@ -6,7 +6,7 @@
   "publisherId": "openly-useful",
   "version": "1.2.0",
   "classification": "open-source",
-  "lifecycle": "release-candidate",
+  "lifecycle": "active",
   "license": "Apache-2.0",
   "ownership": {
     "model": "not-recorded",
@@ -15,12 +15,12 @@
   },
   "repository": {
     "current": {
-      "state": "private",
-      "url": "https://github.com/MeekPhills/project-status-initiative",
+      "state": "public",
+      "url": "https://github.com/Openly-Useful/project-status",
       "relativePath": null
     },
     "publicTarget": {
-      "state": "planned",
+      "state": "public",
       "url": "https://github.com/Openly-Useful/project-status",
       "relativePath": null
     }
@@ -53,7 +53,7 @@
   },
   "states": {
     "local": "ready",
-    "source": "private",
+    "source": "public",
     "packageRegistry": "planned",
     "mcpRegistry": "planned",
     "openaiMarketplace": "planned",

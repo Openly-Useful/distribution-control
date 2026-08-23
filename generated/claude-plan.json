@@ -99,7 +99,7 @@
       "marketplaceState": "planned",
       "repository": {
         "relativePath": null,
-        "state": "planned",
+        "state": "public",
         "url": "https://github.com/Openly-Useful/project-status"
       },
       "skills": [
@@ -117,8 +117,8 @@
       "marketplaceState": "planned",
       "repository": {
         "relativePath": null,
-        "state": "planned",
-        "url": "https://github.com/Openly-Useful/runglance"
+        "state": "public",
+        "url": "https://github.com/Openly-Useful/project-status"
       },
       "skills": [
         {
