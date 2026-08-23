@@ -1,0 +1,26 @@
+name: Validate distribution control
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm test
+      - run: npm run check
+      - name: Verify the live publisher projection
+        run: |
+          curl --fail --silent --show-error --location \
+            https://openlyuseful.org/publisher/manifest.json \
+            --output /tmp/openly-useful-publisher.json
+          node scripts/check.mjs --site-projection /tmp/openly-useful-publisher.json
