@@ -62,7 +62,7 @@
     {
       "blockers": [],
       "claude": "published",
-      "displayName": "Project Status",
+      "displayName": "StatusGlance / Readiness",
       "externalReady": true,
       "hostInstall": "plan-only",
       "id": "project-status",
@@ -71,12 +71,12 @@
       "openai": "published",
       "packageRegistry": "published",
       "source": "public",
-      "version": "1.2.1"
+      "version": "1.3.0"
     },
     {
       "blockers": [],
       "claude": "published",
-      "displayName": "RunGlance",
+      "displayName": "StatusGlance / RunGlance",
       "externalReady": true,
       "hostInstall": "plan-only",
       "id": "runglance",
@@ -85,7 +85,7 @@
       "openai": "published",
       "packageRegistry": "published",
       "source": "public",
-      "version": "1.2.1"
+      "version": "1.3.0"
     },
     {
       "blockers": [],
