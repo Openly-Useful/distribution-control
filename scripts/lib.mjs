@@ -369,10 +369,10 @@ function readinessMarkdown(matrix) {
     "",
     "> Generated from `publisher/publisher.json` and `components/*.json`. Do not edit directly.",
     "",
-    `Publisher: **${matrix.publisher.displayName}** · planned legal name: **${matrix.publisher.plannedLegalName}** · legal status: **${matrix.publisher.legalStatus}**`,
+    `Publisher: **${matrix.publisher.displayName}** · legal entity: **${matrix.publisher.plannedLegalName}** · legal status: **${matrix.publisher.legalStatus}**`,
     "",
     matrix.publisher.externalPublicationAllowed
-      ? "External publication is founder-authorized while LLC formation remains pending. Provider authentication, namespace verification, and review remain independent requirements."
+      ? "The founder authorizes external publication. Provider authentication, namespace verification, and review apply to provider publishing."
       : "External publication is disabled by the canonical publisher record. Local generation and testing are allowed.",
     "",
     "| Component | Version | Source | Local | OpenAI | Claude | Package registry | MCP registry | Host install | Blockers |",

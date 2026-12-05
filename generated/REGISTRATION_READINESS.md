@@ -2,9 +2,9 @@
 
 > Generated from `publisher/publisher.json` and `components/*.json`. Do not edit directly.
 
-Publisher: **Openly Useful** · planned legal name: **Openly Useful LLC** · legal status: **formation-pending**
+Publisher: **Openly Useful** · legal entity: **Openly Useful LLC** · legal status: **active**
 
-External publication is founder-authorized while LLC formation remains pending. Provider authentication, namespace verification, and review remain independent requirements.
+The founder authorizes external publication. Provider authentication, namespace verification, and review apply to provider publishing.
 
 | Component | Version | Source | Local | OpenAI | Claude | Package registry | MCP registry | Host install | Blockers |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
