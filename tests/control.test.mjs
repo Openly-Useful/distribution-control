@@ -17,7 +17,8 @@ test("canonical publisher and all component records validate", () => {
   assert.deepEqual(data.errors, []);
   assert.equal(data.valid, true);
   assert.equal(data.components.length, 7);
-  assert.equal(data.publisher.legal.status, "formation-pending");
+  assert.equal(data.publisher.legal.status, "active");
+  assert.equal(data.publisher.legal.activeName, "Openly Useful LLC");
   assert.equal(data.publisher.legal.currentOperator.type, "founder-individual");
   assert.equal(data.publisher.publication.externalPublicationAllowed, true);
   assert.equal(data.publisher.publication.authorization, "granted");

@@ -2,13 +2,13 @@
 
 This directory is the provider-neutral control layer for Openly Useful Agent Skills and MCP servers. It records publisher policy and component identities once, then generates **plans** for OpenAI/Codex, Claude, the official MCP Registry, and host discovery. It does not install, publish, authenticate, submit, deploy, or modify another repository.
 
-The company record is intentionally `formation-pending`. `Openly Useful LLC` is one planned legal publisher/operator/licensee, not an active entity claim. Until formation is accepted, Openly Useful is founder-operated and external source, package, registry, and provider publication is directly authorized by the founder-owner. Provider account authentication, namespace verification, and provider review remain independent technical gates; they do not require representing the planned LLC as already formed.
+Openly Useful LLC has been formed. The founder currently operates Openly Useful and directly authorizes external source, package, registry, and provider publication. Provider account authentication, namespace verification, and provider review apply to provider publishing.
 
 RunGlance is founder-created and personally owned. Its record explicitly says that no assignment or ownership transfer is required; the planned company relationship is publisher/operator/licensee.
 
 ## Canonical inputs
 
-- `publisher/publisher.json` — the editable source of truth for the shared brand, planned legal identity, domain authority, namespaces, policy URLs, and publication gates.
+- `publisher/publisher.json` — the editable source of truth for the shared brand, legal identity, domain authority, namespaces, policy URLs, and publication gates.
 - `components/*.json` — component version, provenance, skills, MCP identity, provider mapping, and independently modeled local/source/registry/marketplace states.
 - `schemas/*.schema.json` — portable JSON Schemas for the records.
 

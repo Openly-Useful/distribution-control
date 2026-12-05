@@ -6,8 +6,8 @@
   "authorityManifest": "https://openlyuseful.org/publisher/manifest.json",
   "legal": {
     "plannedName": "Openly Useful LLC",
-    "activeName": null,
-    "status": "formation-pending",
+    "activeName": "Openly Useful LLC",
+    "status": "active",
     "currentOperator": {
       "type": "founder-individual",
       "displayName": "Founder of Openly Useful",
@@ -65,7 +65,7 @@
   "artifactPolicy": {
     "authorityEndpoint": "This manifest is the published authority endpoint for Openly Useful publisher and marketplace verification. It is projected from the governed editable publisher source.",
     "derivation": "Provider-specific skills, MCP manifests, packages, and marketplace listings must derive publisher identity, domains, policy URLs, contacts, and namespaces from this published authority endpoint.",
-    "activation": "Openly Useful is founder-operated while Openly Useful LLC formation is pending. External source and registry publication is authorized by the founder-owner. The planned LLC must not be represented as formed, active, or the operator until formation is accepted; later LLC operation does not require a transfer of RunGlance ownership."
+    "activation": "The founder currently operates Openly Useful and authorizes external source and registry publication. RunGlance is founder-owned. The LLC can serve as a future licensee."
   },
-  "lastUpdated": "2026-08-23"
+  "lastUpdated": "2026-12-05"
 }
